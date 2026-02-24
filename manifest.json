@@ -1,0 +1,22 @@
+{
+    "manifest_version": 2,
+    "name": "ImloYor — Tajik Dictionary",
+    "version": "1.0.0",
+    "description": "Hunspell spellcheck dictionary for Tajik language (213,000+ words) / Луғати санҷиши имлои забони тоҷикӣ",
+    "author": "ImloYor",
+    "homepage_url": "https://imloyor.goodmartian.dev",
+    "icons": {
+        "32": "icons/icon-32.png",
+        "64": "icons/icon-64.png",
+        "128": "icons/icon-128.png"
+    },
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "tg-TJ@dictionaries.addons.mozilla.org",
+            "strict_min_version": "63.0"
+        }
+    },
+    "dictionaries": {
+        "tg-TJ": "dictionaries/tg-TJ.dic"
+    }
+}
