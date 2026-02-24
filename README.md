@@ -4,7 +4,7 @@ Hunspell spellcheck dictionary for the Tajik language. Adds Tajik (`tg-TJ`) to F
 
 ## Features
 
-- 213,000+ words
+- 247,000+ words
 - Covers modern Tajik vocabulary including official orthographic dictionary
 - Supports all Tajik-specific characters: ғ, ӣ, қ, ӯ, ҳ, ҷ
 
