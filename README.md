@@ -2,6 +2,8 @@
 
 Hunspell spellcheck dictionary for the Tajik language. Adds Tajik (`tg-TJ`) to Firefox's built-in spell checker.
 
+Check Tajik text online at [imloyor.com](https://imloyor.com).
+
 ## Features
 
 - 247,000+ words
